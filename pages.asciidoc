@@ -4,14 +4,14 @@
 * ログインページ (/login)
 * プロフィールページ (/clans/{clan_name})
 ** ID
-** 軍隊名
+** 軍団名
 ** Discordサーバー
 ** 紹介文
-** 軍隊紹介画像
+** 軍団紹介画像
 ** メンバー一覧
 *** 名前
 *** DIscord ID
 *** 役職
 *** 紹介文
-* 軍隊プロフィール編集ページ (/clans/{clan_name}/edit)
-* 軍隊プロフィール作成ページ (/clans/{clan_name}/new?discord_server_id={discord_server_id})
+* 軍団プロフィール編集ページ (/clans/{clan_name}/edit)
+* 軍団プロフィール作成ページ (/clans/{clan_name}/new?discord_server_id={discord_server_id})
