@@ -2,8 +2,8 @@
 ** 新着の軍団一覧
 * ユーザー登録ページ (/signup)
 * ログインページ (/login)
-* プロフィールページ (/clans/{clan_name})
-** ID
+* プロフィールページ (/clans/{clan_id})
+** クランID
 ** 軍団名
 ** Discordサーバー
 ** 紹介文
@@ -13,5 +13,5 @@
 *** DIscord ID
 *** 役職
 *** 紹介文
-* 軍団プロフィール編集ページ (/clans/{clan_name}/edit)
-* 軍団プロフィール作成ページ (/clans/{clan_name}/new?discord_server_id={discord_server_id})
+* 軍団プロフィール編集ページ (/clans/{clan_id}/edit)
+* 軍団プロフィール作成ページ (/clans/{clan_id}/new?discord_server_id={discord_server_id})
